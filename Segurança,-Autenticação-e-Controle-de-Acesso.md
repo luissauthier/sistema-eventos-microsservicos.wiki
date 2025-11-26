@@ -230,12 +230,4 @@ Validação é feita por:
 
 ---
 
-# 8. Próximos Passos Possíveis (Futuro)
-
-* Implementar Service Tokens para chamadas internas (Usuários ↔ Eventos ↔ Certificados)
-* Adicionar auditoria de alterações de dados (ex.: alteração de e-mail)
-* Criar dashboards de observabilidade
-* Configurar rate limiting no gateway
-* Gerar revogação de tokens
-
 
