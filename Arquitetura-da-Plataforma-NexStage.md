@@ -6,6 +6,8 @@ A plataforma **NexStage** adota uma arquitetura baseada em **Microsserviços**, 
 
 O backend é fragmentado em serviços de domínio específico, cada um responsável por uma fatia do negócio. A comunicação externa é centralizada através de um **API Gateway**.
 
+Documentação Swagger: http://177.44.248.76/docs
+
 ### API Gateway (Nginx)
 Atua como o ponto único de entrada para todas as requisições.
 * **Responsabilidade:** Roteamento reverso, balanceamento de carga e terminação SSL.
