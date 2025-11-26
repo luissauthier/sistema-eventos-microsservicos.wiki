@@ -60,4 +60,4 @@ A persistência de dados segue o padrão de **Database-per-Service** (banco de d
 * **Integridade:** As relações entre domínios (ex: Usuário x Inscrição) são mantidas via referências lógicas (IDs) e não por chaves estrangeiras físicas entre bancos distintos.
 * **Auditabilidade:** As entidades principais (Usuários, Eventos, Presenças) possuem campos de *timestamp* (`created_at`, `updated_at`) para rastreabilidade temporal.
 
-![Untitled diagram-2025-11-26-221815](https://github.com/user-attachments/assets/fb2a4dc9-f66d-4256-ae24-9f6758cabd9b)
+![Untitled diagram-2025-11-26-221938](https://github.com/user-attachments/assets/a6a465cb-b910-4bc9-b0e5-e87d8374d125)
