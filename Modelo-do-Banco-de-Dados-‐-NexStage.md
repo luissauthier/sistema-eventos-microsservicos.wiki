@@ -1,0 +1,1 @@
+![Modelo do Banco de Dados - NexStage-2025-11-26-140458](https://github.com/user-attachments/assets/3aed0e94-a069-4a03-972d-87ce8b12300f)
