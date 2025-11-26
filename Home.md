@@ -1,5 +1,5 @@
 <div align="center">
-    <img src="portal-web/public/nexstage_sem_fundo_branco.svg" alt="NexStage Logo" width="300"/>
+    <img width="500" height="500" alt="logo-email" src="https://github.com/user-attachments/assets/ede47c5f-4205-473e-a571-b3985a06b496" />
     <br/>
     <br/>
     <h1>NexStage</h1>
